@@ -6,3 +6,5 @@ plugins = []  # Plugin support
 # Integrated with blockchain API
 
 def listen_events(): pass  # Event listener
+
+cache = {}  # Simple cache for queries
