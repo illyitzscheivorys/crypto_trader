@@ -12,3 +12,5 @@ cache = {}  # Simple cache for queries
 # Fixed transaction nonce issues
 
 # Fixed potential race conditions
+
+# Added support for ERC-20 tokens
