@@ -14,3 +14,5 @@ cache = {}  # Simple cache for queries
 # Fixed potential race conditions
 
 # Added support for ERC-20 tokens
+
+is_valid = True  # Transaction validation flag
