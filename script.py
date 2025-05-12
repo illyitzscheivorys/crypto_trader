@@ -16,3 +16,5 @@ cache = {}  # Simple cache for queries
 # Added support for ERC-20 tokens
 
 is_valid = True  # Transaction validation flag
+
+balance = 1000.0  # Initial wallet balance
