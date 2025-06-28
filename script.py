@@ -18,3 +18,5 @@ cache = {}  # Simple cache for queries
 is_valid = True  # Transaction validation flag
 
 balance = 1000.0  # Initial wallet balance
+
+version = "1.0"  # Script version
